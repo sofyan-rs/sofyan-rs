@@ -3,7 +3,7 @@
 
 <p>
   I build cross-platform mobile apps and fast, responsive web interfaces,<br />
-  with a focus on smooth user experiences and clean, maintainable code.
+  with a focus on smooth user experiences, clean, and maintainable code.
 </p>
 
 ---
